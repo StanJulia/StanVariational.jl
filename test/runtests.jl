@@ -21,7 +21,7 @@ if haskey(ENV, "JULIA_CMDSTAN_HOME") || haskey(ENV, "CMDSTAN")
 
   stanmodel = VariationalModel("bernoulli", bernoulli_model)
 
-  rc = stan_variational(stanmodel; data=bernoulli_data)
+  rc = stan_variational(stanmodel; data=bernoulli_data, seed=123)
 
   if success(rc)
 
