@@ -1,7 +1,7 @@
 name = "StanVariational"
 uuid = "6ede68ce-8466-5085-8a79-4c4de3d9cf4a"
-authors = ["Rob J Goedman <goedman@mac.com>"]
 version = "4.5.4"
+authors = ["Rob J Goedman <goedman@mac.com>"]
 
 [deps]
 CSV = "336ed68f-0bac-5ca0-87d4-7b16caf5d00b"
@@ -26,6 +26,7 @@ Parameters = "0.12, 0.13"
 Reexport = "1.2"
 StanBase = "4.7"
 StanSample = "7, 8"
+Statistics = "1"
 julia = "1"
 
 [extras]
