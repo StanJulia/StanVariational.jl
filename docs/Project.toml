@@ -1,5 +1,9 @@
 [deps]
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+StanVariational = "6ede68ce-8466-5085-8a79-4c4de3d9cf4a"
+
+[sources]
+StanVariational = {path = ".."}
 
 [compat]
-Documenter = "~0.22"
+Documenter = "1"

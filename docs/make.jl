@@ -9,5 +9,7 @@ makedocs(
 )
 
 deploydocs(
-    repo = "github.com/goedman/StanVariational.jl.git",
+    repo = "github.com/StanJulia/StanVariational.jl.git",
+    devbranch = "master",
+    push_preview = true,
 )
